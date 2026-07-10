@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const EMAIL = 'adityagupta567678@example.com'
+const EMAIL = 'adityagupta567678@gmail.com'
 
 export default function Contact() {
   const [copied, setCopied] = useState(false)
