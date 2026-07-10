@@ -44,7 +44,7 @@ export default function Hero() {
             {/* View Projects */}
             <a
               href="#projects"
-              className="rounded-full bg-ink px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition hover:opacity-90"
+              className="rounded-full bg-ink px-4 py-2 font-mono text-xs uppercase tracking-widest text-paper transition hover:opacity-90"
             >
               View Projects
             </a>
